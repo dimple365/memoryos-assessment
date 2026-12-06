@@ -1,31 +1,38 @@
 # MemoryOS Assessment: Atlas mini-agent
 
-Mock-responder agent using the MemoryOS Python SDK: write, retrieve-before-generate, correction, fallback. Synthetic user: atlas_test_user_01.
+Mock-responder agent using the MemoryOS Python SDK: write, retrieve-before-generate, correction, fallback. Synthetic user: `atlas_test_user_01`.
 
 ## Versions
 - Python 3.15.2
-- memoryo-sdk 0.1.2 (import name: memoryos)
+- memoryo-sdk 0.1.2 (import name: `memoryos`)
+- python-dotenv
 
 ## Setup
+```
 python3 -m venv venv && source venv/bin/activate
 pip install memoryo-sdk python-dotenv
-cp .env.example .env  (then fill in the key)
+cp env.example .env    # then fill in the key
+```
 
-Env vars: MEMORYOS_API_KEY, MEMORYOS_BASE_URL (values omitted)
+Env vars: `MEMORYOS_API_KEY`, `MEMORYOS_BASE_URL` (values omitted)
 
 ## Run in order
-python agent.py 1  (connect)
-python agent.py 2  (save preference, wait for job)
-python agent.py 3  (fresh-session recall)
-python agent.py 4  (correction via follow-up add())
-python agent.py 5  (fallback + memory_visibility check)
+```
+python agent.py 1   # connect
+python agent.py 2   # save preference, wait for job
+python agent.py 3   # fresh-session recall
+python agent.py 4   # correction via follow-up add()
+python agent.py 5   # fallback + memory_visibility check
+```
 
 ## Results
-1 Pass: logs_task1.log
-2 Pass: job completed in about 8s, 1 memory created. logs_task2.log
-3 Pass: retrieved with get(). prepare_turn() returned 409 TURN_409 "turn preparation unavailable" and was not resolved. logs_task3.log
-4 Pass: path = follow-up update via add(). No review was triggered. Right after the job completed, retrieval returned memory_visibility=processing (handled by the pre-LLM check, see logs_task4.log). Re-retrieval returned only the new preference (logs_task4_retry.log).
-5 Pass: live call plus a SIMULATED timeout (labelled). logs_task5.log
+| Task | Status | Notes / log |
+|---|---|---|
+| 1 | Pass | logs_task1.log |
+| 2 | Pass | Job completed in about 8s, 1 memory created. logs_task2.log |
+| 3 | Pass | Retrieved with get(). prepare_turn() returned 409 TURN_409 "turn preparation unavailable" and was not resolved. logs_task3.log |
+| 4 | Pass | Path: follow-up update via add(). No review was triggered. Right after the job completed, retrieval returned memory_visibility=processing (handled by the pre-LLM check, see logs_task4.log). Re-retrieval returned only the new preference (logs_task4_retry.log). |
+| 5 | Pass | Live call plus a SIMULATED timeout (labelled in output). logs_task5.log |
 
 ## Notes
 - Responder is a mock; it formats output from the retrieved preference text.
