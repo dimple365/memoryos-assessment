@@ -39,3 +39,11 @@ python agent.py 5   # fallback + memory_visibility check
 - Blocking on wait_for_job is for the verification test only. In production, reply first and write memory in the background, because extraction is an async LLM job.
 - Synthetic data only. No secrets in this repo.
 - AI tool used: Claude.
+
+## Extra scenarios (extra_tests.py)
+| Scenario | Status | Notes / log |
+|---|---|---|
+| Source/history tracing | Pass | Each memory traces back to its job ID (provenance.event_id), source_event_id and external_conversation_id. logs_extra_tracing.log |
+| Project separation | Fail | I saved a second preference for project Borealis ("numbered list"). Both memories were stored as separate items, but get() returned BOTH for an Atlas query and for a Borealis query, even after memory_visibility cleared (None). I used plain add()/get() and did not explore the SDK's scoping options (e.g. PreferenceApplicability / PreferenceScopeRequest), so this may be a gap in my usage rather than the product. logs_extra_separation.log, logs_extra_separation_retry.log |
+| Competing sources and review handling | Not attempted | No review or clarification was triggered in my runs. |
+| Replay or stale replacement | Not attempted | Out of the time I had. |
