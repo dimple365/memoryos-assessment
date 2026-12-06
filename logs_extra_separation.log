@@ -1,0 +1,12 @@
+job_id: e61ef187-0da1-45c7-8316-9117774bfc66
+job status: completed
+
+--- Atlas | query: Project Atlas status update format ---
+memory_visibility: state='processing' scope='affected_context'
+- Update: for project Atlas, use a short paragraph instead of bullet points.
+- For project Borealis, send status updates as a numbered list.
+
+--- Borealis | query: Project Borealis status update format ---
+memory_visibility: state='processing' scope='affected_context'
+- Update: for project Atlas, use a short paragraph instead of bullet points.
+- For project Borealis, send status updates as a numbered list.

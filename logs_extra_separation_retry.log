@@ -1,0 +1,8 @@
+
+--- query: Project Atlas status update format | attempts: 1 | visibility: None
+- Update: for project Atlas, use a short paragraph instead of bullet points.
+- For project Borealis, send status updates as a numbered list.
+
+--- query: Project Borealis status update format | attempts: 1 | visibility: None
+- Update: for project Atlas, use a short paragraph instead of bullet points.
+- For project Borealis, send status updates as a numbered list.

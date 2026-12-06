@@ -1,0 +1,12 @@
+memory_id: e39a66fd-5b04-4a98-86f8-6ed20bf888fe
+content: Update: for project Atlas, use a short paragraph instead of bullet points.
+source_event_id: dc708ac6-ec47-409e-aa71-d5d02ab62015
+provenance.event_id (job id): 1f2c4815-d99e-40be-b9ed-ab11ecc0d25f
+external_conversation_id: conv-7ce34e0a
+
+memory_id: 047702e3-e18e-41ce-a426-a48f6d66d782
+content: For project Borealis, send status updates as a numbered list.
+source_event_id: 3acaecb5-d122-4dfb-9c01-167d12a61792
+provenance.event_id (job id): e61ef187-0da1-45c7-8316-9117774bfc66
+external_conversation_id: conv-borealis-01
+
