@@ -17,3 +17,8 @@
 - system_prompt_addition is a ready-to-use context block.
 - The "withheld while processing" message is clear and safe: it tells the developer not to present a stale value as current.
 - Correction via a follow-up add() worked with no review needed in my test.
+
+## Extra scenarios
+- **Project separation:** I saved "For project Borealis, send status updates as a numbered list" alongside the Atlas preference. Both were stored as separate memories, but get() returned both for an Atlas query and for a Borealis query, even after memory_visibility cleared (None). I used plain add()/get() and did not explore the SDK's scoping options (PreferenceApplicability / PreferenceScopeRequest), so this may be a gap in my usage. It would help if the Quickstart showed how to scope a memory to a project.
+- **Source/history tracing:** worked well. Each memory traces back to its job ID (provenance.event_id), source_event_id and external_conversation_id.
+- **Not attempted:** competing sources / review handling (no review was triggered in my runs) and replay / stale replacement.
