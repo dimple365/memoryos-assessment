@@ -1,7 +1,7 @@
 # Friction notes
 
 ## Setup
-- After signup, the dashboard showed a "Request access" private-beta screen with a verification-email step instead of going straight to API keys. (Edit this line with how long you waited, or delete it if access was immediate.)
+- After signup, the dashboard showed a "Request access" private-beta screen with a verification-email step before I could create an API key, instead of going straight to the keys page.
 - SDK install was clean: memoryo-sdk 0.1.2 on Python 3.15.2, no errors.
 - The package name and import name differ (`pip install memoryo-sdk`, `import memoryos`). I had to inspect the installed package to find the import name.
 
@@ -13,7 +13,7 @@
 - wait_for_job() returned `attempts: 0` for a completed job, which is confusing.
 
 ## What worked well
-- add() -> wait_for_job() -> get() flow was straightforward.
+- The add() -> wait_for_job() -> get() flow was straightforward.
 - system_prompt_addition is a ready-to-use context block.
 - The "withheld while processing" message is clear and safe: it tells the developer not to present a stale value as current.
 - Correction via a follow-up add() worked with no review needed in my test.
