@@ -1,0 +1,165 @@
+
+--- add result ---
+{
+  "job_id": "1f2c4815-d99e-40be-b9ed-ab11ecc0d25f",
+  "status": "queued",
+  "blocked_reason": null,
+  "retry_after_seconds": null,
+  "budget_remaining_pct": 0.9998,
+  "quota_mode": "FULL",
+  "processing_eta_seconds": null,
+  "processing_status": "normal",
+  "circuit_status": "HEALTHY",
+  "nothing_to_extract": false,
+  "proposal_ids": []
+}
+
+--- job status ---
+{
+  "job_id": "1f2c4815-d99e-40be-b9ed-ab11ecc0d25f",
+  "status": "completed",
+  "proposal_ids": [],
+  "created_memory_ids": [
+    "e39a66fd-5b04-4a98-86f8-6ed20bf888fe"
+  ],
+  "operational_metrics": {
+    "queue_wait_ms": 140
+  },
+  "memories_created": 1,
+  "pending_candidates_buffered": 0,
+  "pending_candidates_promoted": 0,
+  "attempts": 0,
+  "created_at": "2026-12-06 15:35:10.482499+00:00",
+  "processing_started_at": "2026-12-06 15:35:10.603688+00:00",
+  "queue_name": "free-extraction",
+  "error": null,
+  "error_summary": null,
+  "queued_at": "2026-12-06 15:35:10.482499+00:00",
+  "started_at": "2026-12-06 15:35:10.603688+00:00",
+  "completed_at": "2026-12-06 15:35:16.335329+00:00",
+  "dead_lettered_at": null,
+  "extraction_metadata": {
+    "primary_pass": {
+      "model": "gpt-4o-mini",
+      "provider": "openai",
+      "latency_ms": 2269,
+      "input_tokens": 4773,
+      "total_tokens": 4910,
+      "output_tokens": 137,
+      "schema_enforced": true,
+      "wall_latency_ms": 2275
+    },
+    "prompt_context": {
+      "visible_turn_count": 1,
+      "conversation_tokens": 22,
+      "primary_input_tokens": 4362,
+      "composition_hint_tokens": 0,
+      "existing_memories_visible": 1,
+      "existing_memories_included": 1,
+      "existing_memories_available": 1,
+      "primary_input_budget_tokens": 10000,
+      "primary_user_message_tokens": 82,
+      "primary_system_prompt_tokens": 4280,
+      "composition_hint_budget_tokens": 800,
+      "existing_memory_context_tokens": 60,
+      "after_existing_memory_context_tokens": 82,
+      "before_existing_memory_context_tokens": 22,
+      "existing_memory_context_budget_tokens": 1200
+    },
+    "source_decision": {
+      "context": {
+        "sql_count": 1,
+        "sql_complete": true,
+        "vector_calls": 0,
+        "sql_available": true,
+        "max_candidates": 1,
+        "vector_unavailable": 0,
+        "index_gaps_complete": true
+      },
+      "tokens_used": 1460,
+      "pending_count": 0,
+      "complete_calls": 1,
+      "wall_latency_ms": 2211
+    },
+    "compositional_error": null,
+    "correction_recovery": {
+      "error": null,
+      "model": null,
+      "provider": null,
+      "attempted": false,
+      "completed": false,
+      "latency_ms": 0,
+      "input_tokens": 0,
+      "total_tokens": 0,
+      "output_tokens": 0,
+      "wall_latency_ms": 0,
+      "accepted_as_pending": 0,
+      "accepted_for_storage": 0
+    },
+    "candidate_validation": {
+      "rejected": 0,
+      "rejection_counts": {},
+      "accepted_as_pending": 0,
+      "accepted_for_storage": 1,
+      "model_returned_memories": 1,
+      "evidence_rejection_counts": {},
+      "model_marked_nothing_to_extract": false
+    },
+    "memory_clarification": {
+      "requested": false,
+      "rejected_reason": null,
+      "selected_memory_count": 0
+    },
+    "empty_response_repair": {
+      "error": null,
+      "model": null,
+      "reason": null,
+      "provider": null,
+      "attempted": false,
+      "completed": false,
+      "latency_ms": 0,
+      "input_tokens": 0,
+      "total_tokens": 0,
+      "output_tokens": 0,
+      "wall_latency_ms": 0
+    },
+    "proposal_confirmation": {
+      "enabled": false,
+      "pending": 0,
+      "accepted": 0,
+      "rejected_reasons": {},
+      "active_proposal_count": 0
+    },
+    "compositional_entities": 0,
+    "compositional_pass_used": false,
+    "compositional_pass_metrics": {
+      "used": false,
+      "error": null,
+      "model": null,
+      "provider": null,
+      "attempted": false,
+      "completed": false,
+      "latency_ms": 0,
+      "input_tokens": 0,
+      "total_tokens": 0,
+      "output_tokens": 0
+    },
+    "compositional_relationships": 0,
+    "compositional_pass_attempted": false
+  }
+}
+
+--- pending preference reviews ---
+[]
+
+--- retrieved context ---
+retrieval_id: a4d67593-5232-49a3-b468-2b134e6165d9
+memory_visibility: state='processing' scope='affected_context'
+system_prompt_addition: MemoryOS has withheld affected context while an update is processing. Do not present a withheld stored value as current. This status is not a request for user clarification.
+
+What you know about this user:
+- Update: for project Atlas, use a short paragraph instead of bullet points.
+item: e39a66fd-5b04-4a98-86f8-6ed20bf888fe | Update: for project Atlas, use a short paragraph instead of bullet points.
+
+REPLY after correction:
+[memory withheld: processing] Here is a general status update (no personalization).

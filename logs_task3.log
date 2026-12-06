@@ -1,0 +1,13 @@
+
+--- retrieved context ---
+retrieval_id: b8991fcf-5049-4f9b-8bc0-026a4cd1e87e
+memory_visibility: None
+system_prompt_addition: What you know about this user:
+- For project Atlas, send status updates as bullet points.
+item: 61d60fa4-bb27-4b0d-8489-859550a2a334 | For project Atlas, send status updates as bullet points.
+
+REPLY:
+Project Atlas status:
+- Milestone 1 done
+- API integration in progress
+- Launch review Friday
